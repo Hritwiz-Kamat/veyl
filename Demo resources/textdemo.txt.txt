@@ -1,0 +1,21 @@
+Name: Rahul Sharma
+
+
+
+Email: rahul.sharma@example.com
+
+
+
+Phone: 9876543210 
+
+
+
+PAN: ABCDE1234F
+
+
+
+Bank Account: 123456789012
+
+
+
+Company: Nexora Technologies Pvt. Ltd.
